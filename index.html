@@ -14,7 +14,6 @@
       position: relative;
     }
 
-    /* TITLE fills the full left half, vertically centered */
     .title {
       position: absolute;
       left: 0;
@@ -26,8 +25,8 @@
       justify-content: center;
       padding-left: 3vw;
       font-family: 'Libre Baskerville', serif;
-      font-size: 16vw;
-      line-height: 1.2;
+      font-size: 11vw;
+      line-height: 1.05;
       color: #C20000;
       font-style: normal;
       font-weight: 400;
@@ -36,7 +35,6 @@
       user-select: none;
     }
 
-    /* PHOTOS — z-index 2 so they sit on top of letters */
     .photos img {
       position: absolute;
       cursor: pointer;
@@ -50,7 +48,6 @@
       z-index: 20;
     }
 
-    /* scattered all over — on the letters, right side, everywhere */
     .photos img:nth-child(1)  { width: 10vw; top: 3vh;   left: 28vw; }
     .photos img:nth-child(2)  { width: 7vw;  top: 2vh;   left: 55vw; }
     .photos img:nth-child(3)  { width: 8vw;  top: 5vh;   left: 72vw; }
@@ -74,7 +71,6 @@
     .photos img:nth-child(21) { width: 8vw;  top: 70vh;  left: 52vw; }
     .photos img:nth-child(22) { width: 9vw;  top: 67vh;  left: 72vw; }
 
-    /* FULLSCREEN OVERLAY */
     #overlay {
       position: fixed;
       inset: 0;
@@ -104,28 +100,28 @@
 </h1>
 
 <div class="photos">
-  <img src="images/home1.jpg"   onclick="openMemory('m1', event)">
-  <img src="images/home2.jpg"   onclick="openMemory('m2', event)">
-  <img src="images/home3.jpg"   onclick="openMemory('m3', event)">
-  <img src="images/home4.jpg"   onclick="openMemory('m4', event)">
-  <img src="images/home5.jpg"   onclick="openMemory('m5', event)">
-  <img src="images/home6.jpg"   onclick="openMemory('m6', event)">
-  <img src="images/home7.jpg"   onclick="openMemory('m7', event)">
-  <img src="images/home8.jpg"  onclick="openMemory('m8', event)">
-  <img src="images/home9.jpg"   onclick="openMemory('m9', event)">
-  <img src="images/home10.jpg"  onclick="openMemory('m10', event)">
-  <img src="images/home11.jpg" onclick="openMemory('m11', event)">
-  <img src="images/home12.jpg" onclick="openMemory('m12', event)">
-  <img src="images/home13.jpg" onclick="openMemory('m13', event)">
-  <img src="images/home14.jpg" onclick="openMemory('m14', event)">
-  <img src="images/home15.jpg" onclick="openMemory('m15', event)">
-  <img src="images/home16.jpg" onclick="openMemory('m16', event)">
-  <img src="images/home17.jpg" onclick="openMemory('m17', event)">
-  <img src="images/home18.jpg"  onclick="openMemory('m18', event)">
-  <img src="images/home19.jpg" onclick="openMemory('m19', event)">
-  <img src="images/home20.jpg"  onclick="openMemory('m20', event)">
-  <img src="images/home21.jpg" onclick="openMemory('m21', event)">
-  <img src="images/home22.jpg" onclick="openMemory('m22', event)">
+  <img src="love/images/home1.jpg"  onclick="openMemory('m1', event)">
+  <img src="love/images/home2.jpg"  onclick="openMemory('m2', event)">
+  <img src="love/images/home3.jpg"  onclick="openMemory('m3', event)">
+  <img src="love/images/home4.jpg"  onclick="openMemory('m4', event)">
+  <img src="love/images/home5.jpg"  onclick="openMemory('m5', event)">
+  <img src="love/images/home6.jpg"  onclick="openMemory('m6', event)">
+  <img src="love/images/home7.jpg"  onclick="openMemory('m7', event)">
+  <img src="love/images/home8.jpg"  onclick="openMemory('m8', event)">
+  <img src="love/images/home9.jpg"  onclick="openMemory('m9', event)">
+  <img src="love/images/home10.jpg" onclick="openMemory('m10', event)">
+  <img src="love/images/home11.jpg" onclick="openMemory('m11', event)">
+  <img src="love/images/home12.jpg" onclick="openMemory('m12', event)">
+  <img src="love/images/home13.jpg" onclick="openMemory('m13', event)">
+  <img src="love/images/home14.jpg" onclick="openMemory('m14', event)">
+  <img src="love/images/home15.jpg" onclick="openMemory('m15', event)">
+  <img src="love/images/home16.jpg" onclick="openMemory('m16', event)">
+  <img src="love/images/home17.jpg" onclick="openMemory('m17', event)">
+  <img src="love/images/home18.jpg" onclick="openMemory('m18', event)">
+  <img src="love/images/home19.jpg" onclick="openMemory('m19', event)">
+  <img src="love/images/home20.jpg" onclick="openMemory('m20', event)">
+  <img src="love/images/home21.jpg" onclick="openMemory('m21', event)">
+  <img src="love/images/home22.jpg" onclick="openMemory('m22', event)">
 </div>
 
 <div id="overlay" onclick="closeMemory()">
@@ -135,28 +131,28 @@
 
 <script>
   const memories = {
-    m1:  { img: "images/memory1.png",  audio: "audio/audio1.mp3" },
-    m2:  { img: "images/memory2.png",  audio: "audio/audio2.mp3" },
-    m3:  { img: "images/memory3.png",  audio: "audio/audio3.mp3" },
-    m4:  { img: "images/memory4.png",  audio: "audio/audio4.mp3" },
-    m5:  { img: "images/memory5.png",  audio: "audio/audio5.mp3" },
-    m6:  { img: "images/memory6.png",  audio: "audio/audio6.mp3" },
-    m7:  { img: "images/memory7.png",  audio: "audio/audio7.mp3" },
-    m8:  { img: "images/memory8.png",  audio: "audio/audio8.mp3" },
-    m9:  { img: "images/memory9.png",  audio: "audio/audio9.mp3" },
-    m10: { img: "images/memory10.png", audio: "audio/audio10.mp3" },
-    m11: { img: "images/memory11.png", audio: "audio/audio11.mp3" },
-    m12: { img: "images/memory12.png", audio: "audio/audio12.mp3" },
-    m13: { img: "images/memory13.png", audio: "audio/audio13.mp3" },
-    m14: { img: "images/memory14.png", audio: "audio/audio14.mp3" },
-    m15: { img: "images/memory15.png", audio: "audio/audio15.mp3" },
-    m16: { img: "images/memory16.png", audio: "audio/audio16.mp3" },
-    m17: { img: "images/memory17.png", audio: "audio/audio17.mp3" },
-    m18: { img: "images/memory18.png", audio: "audio/audio18.mp3" },
-    m19: { img: "images/memory19.png", audio: "audio/audio19.mp3" },
-    m20: { img: "images/memory20.png", audio: "audio/audio20.mp3" },
-    m21: { img: "images/memory21.png", audio: "audio/audio21.mp3" },
-    m22: { img: "images/memory22.png", audio: "audio/audio22.mp3" },
+    m1:  { img: "love/images/memory1.png",  audio: "love/audio/audio1.mp3" },
+    m2:  { img: "love/images/memory2.png",  audio: "love/audio/audio2.mp3" },
+    m3:  { img: "love/images/memory3.png",  audio: "love/audio/audio3.mp3" },
+    m4:  { img: "love/images/memory4.png",  audio: "love/audio/audio4.mp3" },
+    m5:  { img: "love/images/memory5.png",  audio: "love/audio/audio5.mp3" },
+    m6:  { img: "love/images/memory6.png",  audio: "love/audio/audio6.mp3" },
+    m7:  { img: "love/images/memory7.png",  audio: "love/audio/audio7.mp3" },
+    m8:  { img: "love/images/memory8.png",  audio: "love/audio/audio8.mp3" },
+    m9:  { img: "love/images/memory9.png",  audio: "love/audio/audio9.mp3" },
+    m10: { img: "love/images/memory10.png", audio: "love/audio/audio10.mp3" },
+    m11: { img: "love/images/memory11.png", audio: "love/audio/audio11.mp3" },
+    m12: { img: "love/images/memory12.png", audio: "love/audio/audio12.mp3" },
+    m13: { img: "love/images/memory13.png", audio: "love/audio/audio13.mp3" },
+    m14: { img: "love/images/memory14.png", audio: "love/audio/audio14.mp3" },
+    m15: { img: "love/images/memory15.png", audio: "love/audio/audio15.mp3" },
+    m16: { img: "love/images/memory16.png", audio: "love/audio/audio16.mp3" },
+    m17: { img: "love/images/memory17.png", audio: "love/audio/audio17.mp3" },
+    m18: { img: "love/images/memory18.png", audio: "love/audio/audio18.mp3" },
+    m19: { img: "love/images/memory19.png", audio: "love/audio/audio19.mp3" },
+    m20: { img: "love/images/memory20.png", audio: "love/audio/audio20.mp3" },
+    m21: { img: "love/images/memory21.png", audio: "love/audio/audio21.mp3" },
+    m22: { img: "love/images/memory22.png", audio: "love/audio/audio22.mp3" },
   };
 
   let fadeInterval = null;
